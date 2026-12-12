@@ -7,7 +7,7 @@ River 的 Dalamud 插件合集仓库。
 | 插件 | 描述 | 版本 |
 |------|------|------|
 | RiverBox | RiverBox 自用插件 | 1.0.12.0 |
-| AutomaticHunting | 自动狩猎跟车 | 2.4.9.18 |
+| AutomaticHunting | 自动狩猎跟车 | 2.4.9.19 |
 | AllPotPredictor | 全大区魔法罐预测 | 1.4.2.0 |
 | SCounter | 吃S统计 — 狩猎成就增量与个人 S 怪讨伐记录 | 1.8.4.0 |
 
